@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  node:
+    uses: Yousefa7medmaher/reusable-workflows/.github/workflows/node-ci.yml@main
+    with:
+      fail-on-lint: false
+      fail-on-test: false
+
+  security:
+    uses: Yousefa7medmaher/reusable-workflows/.github/workflows/security-scan.yml@main
