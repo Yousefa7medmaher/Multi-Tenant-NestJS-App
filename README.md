@@ -1,4 +1,6 @@
-## Clean Architecture
+<p align="center"><img src="./.github/assets/header.svg" width="100%" alt="Multi-tenant NestJS. One API, many customers: each tenant signs in and works inside its own database schema."/></p>
+
+## <img src="./.github/assets/icon-architecture.svg" width="30" align="top" alt=""/> Clean Architecture
 
 This project follows a clean architecture:
 
@@ -8,7 +10,7 @@ This project follows a clean architecture:
 
 ---
 
-## Auth API Endpoints
+## <img src="./.github/assets/icon-api.svg" width="30" align="top" alt=""/> Auth API Endpoints
 
 ### Register (Admin/Public)
 
